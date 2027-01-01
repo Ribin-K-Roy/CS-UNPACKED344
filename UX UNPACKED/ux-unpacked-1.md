@@ -1,6 +1,6 @@
 # UX Unpacked
 
-**Essential frameworks, one concept at a time**
+**Essential frameworks, one concept at a time.**
 
 ### Why This Matters to You
 
